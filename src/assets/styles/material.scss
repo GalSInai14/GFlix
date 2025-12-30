@@ -1,0 +1,4 @@
+@use "@anular/material" as mat;
+@import "./colors.scss";
+
+@include mat.core();

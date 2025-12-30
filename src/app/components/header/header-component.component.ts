@@ -9,4 +9,6 @@ import { MatButtonModule } from '@angular/material/button';
   templateUrl: './header-component.component.html',
   styleUrl: './header-component.component.scss',
 })
-export class HeaderComponentComponent {}
+export class HeaderComponentComponent {
+  // Hi Shahar
+}
